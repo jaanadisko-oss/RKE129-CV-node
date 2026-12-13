@@ -1,0 +1,48 @@
+{
+    "fName": "Jaana",
+    "lName": "Disko",
+    "age": 36,
+    "jobTitle": "Logistik",
+    "email": "jaana.disko@email.ee",
+    "phone": "+372 5555 5555",
+    "location": "Tallinn, Eesti",
+    "about": "Transport-logistika 3. kursuse tudeng Tallinna Tehnikakõrgkoolis. Töötan logistikuna ja korraldan importvedusid Rootsist. Olen täpne, kiire otsustaja ja hea suhtleja. Otsin võimalust areneda logistika ja tarneahela juhtimise valdkonnas.",
+    "education": [
+        {
+            "school": "Tallinna Tehnikakõrgkool",
+            "years": "2024 – praegu",
+            "specialty": "Transport-Logistika (rakenduskõrgharidus, sessioonõpe)",
+            "description": "Õpingud: tarneahela juhtimine, logistikakulude arvestus, transpordisüsteemid, infosüsteemid."
+        },
+        {
+            "school": "Gümnaasium",
+            "years": "20XX – 20XX",
+            "specialty": "Keskharidus",
+            "description": ""
+        }
+    ],
+    "experience": [
+        {
+            "position": "Logistik – DSV Estonia",
+            "years": "20XX – praegu",
+            "description": "Importvedude korraldamine Rootsist Eestisse, suhtlus klientide ja vedajatega, saatedokumentide kontroll."
+        },
+        {
+            "position": "Töökoht 2",
+            "years": "20XX – 20XX",
+            "description": ""
+        }
+    ],
+    "skills": [
+        "Fleet Complete",
+        "MS Excel, Word",
+        "Veodokumendid (CMR)",
+        "Meeskonnatöö"
+    ],
+    "languages": [
+        "Eesti keel – emakeel",
+        "Inglise keel – B2",
+        "Keel 3",
+        "B-kategooria juhiluba"
+    ]
+}
