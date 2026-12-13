@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="et">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title><%= cv.fName %> <%= cv.lName %> - CV</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1><%= cv.fName %> <%= cv.lName %></h1>
+            <p class="job-title"><%= cv.jobTitle %></p>
+
+            <ul class="contacts">
+                <li><i class="fa-regular fa-envelope"></i> <%= cv.email %></li>
+                <li><i class="fa-solid fa-phone"></i> <%= cv.phone %></li>
+                <li><i class="fa-solid fa-location-dot"></i> <%= cv.location %></li>
+                <li><i class="fa-solid fa-user"></i> Vanus: <%= cv.age %></li>
+            </ul>
+        </header>
+
+        <section class="main">
+            <div class="about">
+                <div class="profile-image">
+                    <img src="images/1.jpeg" alt="Logistika pilt">
+                </div>
+
+                <div class="about-content">
+                    <h2 class="main-title">Minust</h2>
+                    <p class="about-text"><%= cv.about %></p>
+
+                    <ul class="about-actions">
+                        <li><i class="fa-solid fa-download"></i></li>
+                        <li><i class="fa-solid fa-share-nodes"></i></li>
+                        <li><i class="fa-solid fa-print"></i></li>
+                    </ul>
+
+                    <a href="#" class="btn">Lae CV alla</a>
+                </div>
+            </div>
+
+            <div class="education">
+                <h2 class="main-title">Haridus</h2>
+
+                <ul class="cv-list">
+                    <% cv.education.forEach( school => { %>
+                        <li>
+                            <h3 class="cv-list-title"><%= school.school %></h3>
+                            <p class="cv-list-date"><%= school.years %> | <%= school.specialty %></p>
+                            <% if (school.description) { %>
+                                <p class="cv-list-text"><%= school.description %></p>
+                            <% } %>
+                        </li>
+                    <% }) %>
+                </ul>
+            </div>
+
+            <div class="experience">
+                <h2 class="main-title">Töökogemus</h2>
+
+                <ul class="cv-list">
+                    <% cv.experience.forEach( job => { %>
+                        <li>
+                            <h3 class="cv-list-title"><%= job.position %></h3>
+                            <p class="cv-list-date"><%= job.years %></p>
+                            <% if (job.description) { %>
+                                <p class="cv-list-text"><%= job.description %></p>
+                            <% } %>
+                        </li>
+                    <% }) %>
+                </ul>
+            </div>
+
+            <div class="skills">
+                <h2 class="main-title">Lisakompetentsid ja kvalifikatsioonid</h2>
+
+                <div class="skills-list">
+                    <h3 class="skills-title">Oskused</h3>
+                    <ul>
+                        <% cv.skills.forEach( skill => { %>
+                            <li><%= skill %></li>
+                        <% }) %>
+                    </ul>
+                </div>
+
+                <div class="languages-list">
+                    <h3 class="skills-title">Keeled ja load</h3>
+                    <ul>
+                        <% cv.languages.forEach( language => { %>
+                            <li><%= language %></li>
+                        <% }) %>
+                    </ul>
+                </div>
+            </div>
+
+            <hr>
+
+        </section>
+
+        <footer>
+            <div class="contact">
+                <p>Kontakt: <span><%= cv.email %></span> <span class="separator">|</span> <span><%= cv.phone %></span></p>
+            </div>
+
+            <div class="social-media">
+                <ul class="social-media-list">
+                    <li><a href="#"><i class="fa-brands fa-linkedin"></i></a></li>
+                    <li><a href="#"><i class="fa-brands fa-square-facebook"></i></a></li>
+                    <li><a href="#"><i class="fa-brands fa-instagram"></i></a></li>
+                </ul>
+            </div>
+
+            <div class="copyright">
+                <span id="copyright">2026 &#169; <%= cv.fName %> <%= cv.lName %></span>
+            </div>
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
